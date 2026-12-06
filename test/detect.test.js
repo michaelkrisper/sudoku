@@ -48,7 +48,7 @@ const py = spawnSync('python3', ['-c', 'import PIL, numpy'], { stdio: 'ignore' }
 test('reads synthetic sudoku photos', {
   skip: py.status !== 0 && 'needs python3 with Pillow + numpy',
 }, () => {
-  const dir = mkdtempSync(join(tmpdir(), 'sudokufoto-'));
+  const dir = mkdtempSync(join(tmpdir(), 'sudoku-'));
   const gen = spawnSync('python3', [
     'tools/synth.py',
     dir,

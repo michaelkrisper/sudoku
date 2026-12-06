@@ -27,7 +27,7 @@ node scripts/e2e.mjs <url> [outdir]     # E2E against another URL / screenshot d
   trusting a green local run.
 - E2E needs `google-chrome`, Pillow/NumPy, `fc-match` and the Liberation Sans font
   (fixed font, so results match CI). It uses DevTools port 9335: one instance at a time.
-- The photo test and E2E create `sudokufoto-*` temp dirs (PGMs, Chrome profile) in
+- The photo test and E2E create `sudoku-*` temp dirs (PGMs, Chrome profile) in
   `$TMPDIR` and do not delete them; clean up after local runs.
 
 Measuring recognition and retraining (see README):

@@ -1,6 +1,6 @@
 // Network first, so a deploy shows up on the next load; the cache only
 // serves when offline.
-const CACHE = 'sudokufoto';
+const CACHE = 'sudoku';
 const SHELL = [
   './',
   'index.html',
