@@ -1,5 +1,5 @@
 {
-  "name": "sudokufoto",
+  "name": "sudoku",
   "version": "1.0.0",
   "description": "Photograph a sudoku and see the solution instantly: recognition and solver run entirely in the browser as an installable web app",
   "homepage": "https://sudoku.krisperapps.de/",

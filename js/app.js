@@ -2,7 +2,7 @@ import { conflicts, solve } from './solver.js';
 import { VERSION } from './version.js';
 
 const $ = (id) => document.getElementById(id);
-const STORE = 'sudokufoto-v1';
+const STORE = 'sudoku-v1';
 const UNSURE = 0.9;
 
 const S = {

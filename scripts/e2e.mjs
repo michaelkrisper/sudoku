@@ -16,7 +16,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
 const base = process.argv[2] ?? 'http://localhost:8792/';
-const out = process.argv[3] ?? join(tmpdir(), 'sudokufoto-shots');
+const out = process.argv[3] ?? join(tmpdir(), 'sudoku-shots');
 mkdirSync(out, { recursive: true });
 const port = 9335;
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -26,7 +26,7 @@ const SOLUTION = '53467891267219534819834256785976142342685379171392485696153728
 const PUZZLE2 = '000260701680070090190004500820100040004602900050003028009300074040050036703018000';
 const SOLUTION2 = '435269781682571493197834562826195347374682915951743628519326874248957136763418259';
 
-const work = mkdtempSync(join(tmpdir(), 'sudokufoto-e2e-'));
+const work = mkdtempSync(join(tmpdir(), 'sudoku-e2e-'));
 // One fixed font (CI installs it), so the photos and their recognition are the
 // same on every machine; a random installed font can make a digit uncertain.
 const font = spawnSync('fc-match', ['-f', '%{file}', 'Liberation Sans'], { encoding: 'utf8' }).stdout;
@@ -81,7 +81,7 @@ const chrome = spawn(
     '--use-fake-device-for-media-stream',
     `--use-file-for-fake-video-capture=${camFile}`,
     `--remote-debugging-port=${port}`,
-    `--user-data-dir=${mkdtempSync(join(tmpdir(), 'sudokufoto-chrome-'))}`,
+    `--user-data-dir=${mkdtempSync(join(tmpdir(), 'sudoku-chrome-'))}`,
     '--window-size=390,844',
     'about:blank',
   ],

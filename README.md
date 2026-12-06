@@ -1,4 +1,4 @@
-# Sudokufoto
+# Sudoku
 
 Photograph a sudoku with your phone and see the solution instantly.
 
