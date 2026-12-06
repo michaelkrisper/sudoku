@@ -24,7 +24,7 @@
 
 ## Development
 
-Requires Node 24, and Python 3 with Pillow and NumPy for the tests (they render
+Requires Node 26, and Python 3 with Pillow and NumPy for the tests (they render
 synthetic photos).
 
 ```sh
